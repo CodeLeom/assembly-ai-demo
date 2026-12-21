@@ -2,7 +2,7 @@ import "./globals.css";
 export const metadata = {
   title: "VoiceLens | AssemblyAI support demo",
   description:
-    "Independent guide to AssemblyAI speech APIs by Ayodele Aransiola.",
+    "Independent guide to AssemblyAI speech APIs.",
 };
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
