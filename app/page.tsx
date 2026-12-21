@@ -360,7 +360,7 @@ export default function Page() {
         )}
       </main>
       <div className="credit">
-        Built by Ayodele Aransiola · Independent prototype
+        Built with 🤍 by Ayodele Aransiola · Independent prototype
       </div>
     </>
   );
