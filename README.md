@@ -1,6 +1,6 @@
 # VoiceLens
 
-An independent AssemblyAI support demo built by Ayodele Aransiola with Next.js and TypeScript.
+An independent AssemblyAI support demo built with Next.js and TypeScript.
 
 Try “How do I identify speakers?” or “Why am I getting a 401 error?” You can edit a spoken question before submitting it. The app selects a curated answer locally, links to the documentation and can read the answer aloud. Copy chat prepares a handoff without submitting a ticket.
 
